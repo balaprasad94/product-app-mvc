@@ -1,0 +1,22 @@
+﻿@model RelatedProductViewModel
+
+
+<div class="col-md-3">
+    <div class="card mb-3">
+        <img class="img-thumbnail" src="@Model.ImageUrl" alt="@Model.Title" />
+        <div class="card-body">
+            <h6 class="card-title fs-6">@Model.Title</h6>
+            <div>
+                @if (Model.DiscountedPrice.HasValue)
+                {
+                    <p><span class="text-danger fs-4 me-2">€ @Model.DiscountedPrice</span><del class="text-muted">€ @Model.Price</del> </p>
+                }
+                else
+                {
+                    <p class="fs-4">€ @Model.Price</p>
+                }
+            </div>
+
+        </div>
+    </div>
+</div>

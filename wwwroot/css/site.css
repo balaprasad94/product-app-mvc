@@ -1,0 +1,127 @@
+﻿
+/*Toast message plugin style*/
+#toast-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+    z-index: 9999;
+}
+.toast-message {
+    background: white;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    min-width: 200px;
+    position: relative;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    display: none;
+}
+.toast-message.success {
+    border: 1px solid yellow;
+ }
+.toast-message.error {
+    border: 1px solid red;
+ }
+.toast-close-btn {
+    position: absolute;
+    top: 14px;
+    right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 14px;
+}
+
+
+
+
+/* Additional nav style */
+.nav-link {
+    color: #c4c4c4 !important;
+    font-size: 13px !important;
+}
+.nav-right-item {
+    color: #c4c4c4 !important;
+    font-size: 13px;
+}
+.nav-link.active {
+    color: red !important;
+    font-weight: 500 !important;
+}
+
+/* Tab  style */
+.tab-content {
+    border: 1px solid #dee2e6;
+    border-top: none;
+    padding: 1rem;
+    background-color: #fff;
+    overflow-x: auto;
+    border-radius: 0 0 10px 10px;
+}
+.tab-pane {
+    display: none;
+}
+.tab-pane.active {
+   display: block;
+}
+
+
+
+/*Rating style*/
+.rating-star {
+    color: #f3b514 !important;
+}
+.related-product-wrapper img {
+    height: 280px !important;
+}
+
+.related-product-wrapper .card {
+    height: 380px !important;
+}
+.related-product-wrapper .card-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    height: 35px;
+}
+
+.breadcrumb {
+    font-size: 12px !important;
+    padding: 17px !important;
+}
+
+
+
+/*Product slider  css*/
+.thumb-image:hover {
+    border: 2px solid #d52525;
+}
+
+#thumbnails img {
+    max-width: 80px;
+    transition: border 0.2s ease;
+}
+.active-thumbnail {
+    border: 2px solid #d52525;
+    box-shadow: 0 0 5px #f8c4c9;
+}
+
+footer {
+    font-size: 14px;
+}
+
+/*Details page*/
+button.action-btn {
+    width: 190px !important;
+}
+
+/*utility*/
+.cursor-pointer {
+    cursor: pointer;
+}

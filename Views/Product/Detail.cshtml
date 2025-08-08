@@ -1,0 +1,73 @@
+﻿@model ProductDetailViewModel
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="product-detail container">
+    <div class="row">
+   
+        <div class="col-12 col-md-6">
+            <div class="d-flex flex-column-reverse flex-md-row align-items-start">
+                <!-- use to ge the images in js  -->
+                <div id="product-image-data" class="hidden" data-images='@Html.Raw(Json.Serialize(Model.ImageUrls))'></div>
+
+                <div id="thumbnails" class="d-flex flex-row flex-md-column gap-2 mt-3 mt-md-0 me-md-3">
+                    @for (int i = 0; i < Model?.ImageUrls?.Count; i++)
+                    {
+                        <img src="@Model.ImageUrls[i]" data-index="@i" class="img-thumbnail thumb-image" width="80" style="cursor:pointer;" />
+                    }
+                </div>
+
+                <div class="position-relative w-100 text-center">
+                    <span id="prev" class=" text-danger cursor-pointer  fs-2 position-absolute top-50 start-0 translate-middle-y"><i class="fa-solid fa-chevron-left"></i></span>
+
+                    <img id="main-image" src="@Model?.ImageUrls?.First()" class="img-fluid" style="max-width: 100%; height: auto;" />
+
+                    <span id="next" class="text-danger fs-2 cursor-pointer  position-absolute top-50 end-0 translate-middle-y"><i class="fa-solid fa-chevron-right"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <h4 class="text-uppercase mt-1">@Model.Title</h4>
+            <p><strong>SKU:</strong> @Model.SKU</p>
+            <p><strong>Brand:</strong> @Model.Brand</p>
+            <p>
+            <p>
+                @if (Model.DiscountedPrice.HasValue)
+                {
+                    <span class="text-danger fw-bold fs-4">€ @Model.DiscountedPrice</span>
+                    <span class="text-muted text-decoration-line-through ms-2">€ @Model.Price</span>
+                }
+                else
+                {
+                    <span class="fw-bold fs-4">€ @Model.Price</span>
+                }
+            </p>
+            </p>
+            <p>
+                @if (Model.InStock)
+                {
+                    <span class="badge bg-success">In Stock</span>
+                }
+                else
+                {
+                    <span class="badge bg-danger">Out of Stock</span>
+                }
+            </p>
+            <div class="d-flex  gap-2 mb-2">
+                <button class="btn btn-danger rounded-pill action-btn" onclick="$.toastMessage('success', 'Added to cart!', {sticky:true})">
+                    <i class="fas fa-shopping-cart rounded-pill"></i> Add to Cart
+                </button>
+
+                <button class="btn btn-warning rounded-pill action-btn" onclick="$.toastMessage('error', 'Something went wrong!')">
+                    <i class="fas fa-heart"></i> Add to Wishlist
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+    @await Html.PartialAsync("Partials/_Tabs", Model)
+    @await Html.PartialAsync("Partials/_RelatedProducts", Model.RelatedProducts)
+</div>

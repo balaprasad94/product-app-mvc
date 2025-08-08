@@ -1,0 +1,54 @@
+﻿<Properties StartupConfiguration="{01678B4C-F726-4B1A-A0DA-5B0DAFAB2421}|Default">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.ItemProperties.product-app PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Models/ReviewViewModel.cs">
+    <Files>
+      <File FileName="Controllers/ProductController.cs" Line="64" Column="1" />
+      <File FileName="Views/Product/Partials/_RelatedProducts.cshtml" Line="5" Column="26" />
+      <File FileName="Views/Shared/_Layout.cshtml" Line="17" Column="34" />
+      <File FileName="Views/Shared/_ValidationScriptsPartial.cshtml" Line="1" Column="1" />
+      <File FileName="wwwroot/js/ToastMessage.js" Line="49" Column="1" />
+      <File FileName="wwwroot/js/site.js" Line="22" Column="1" />
+      <File FileName="wwwroot/css/site.scss" Line="166" Column="17" />
+      <File FileName="Views/Product/Detail.cshtml" Line="68" Column="1" />
+      <File FileName="Views/Product/Partials/_Tabs.cshtml" Line="5" Column="44" />
+      <File FileName="Models/RelatedProductViewModel.cs" Line="4" Column="22" />
+      <File FileName="appsettings.json" Line="1" Column="1" />
+      <File FileName="Properties/launchSettings.json" Line="29" Column="2" />
+      <File FileName="Views/Product/Partials/_ProductCard.cshtml" Line="16" Column="39" />
+      <File FileName="Views/_ViewImports.cshtml" Line="5" Column="1" />
+      <File FileName="Views/_ViewStart.cshtml" Line="1" Column="1" />
+      <File FileName="Models/ProductDetailViewModel.cs" Line="1" Column="1" />
+      <File FileName="Models/ReviewViewModel.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="product-app" expanded="True">
+            <Node name="product-app" expanded="True">
+              <Node name="Controllers" expanded="True" />
+              <Node name="Models" expanded="True">
+                <Node name="ReviewViewModel.cs" selected="True" />
+              </Node>
+              <Node name="Properties" expanded="True" />
+              <Node name="Views" expanded="True">
+                <Node name="Product" expanded="True">
+                  <Node name="Partials" expanded="True" />
+                </Node>
+                <Node name="Shared" expanded="True" />
+              </Node>
+              <Node name="wwwroot" expanded="True">
+                <Node name="css" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

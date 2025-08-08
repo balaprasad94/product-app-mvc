@@ -1,0 +1,16 @@
+﻿@model List<ReviewViewModel>
+
+<div>
+    <h6 class="title">
+        Reviews
+    </h6>
+    @foreach (var review in Model)
+    {
+        <div class="mb-3">
+            <strong>@review.Author</strong> - @review.Rating <span class="rating-star">★</span>
+            <p>@review.Comment</p>
+        </div>
+    }
+</div>
+
+

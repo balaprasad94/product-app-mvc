@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - product_app</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css"  />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+
+
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 fixed-top">
+            <div class="container">
+                <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" asp-controller="Product" asp-action="Index">Detail</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" asp-controller="Product" asp-action="Detail">PRODUCT</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                INFO
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                    <div class="d-flex">
+                        <div class="d-flex align-items-center nav-right-item ">
+                            <div class="position-relative me-3 mt-1">
+                                <i class="fa-solid fa-cart-shopping fa-lg"></i>
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    2
+                                </span>
+                            </div>
+                            <div>2 Items</div>
+                            <div class="mx-2">|</div>
+                            <div>€56.00</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+
+            <nav  class="pb-3">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="#"><i class="fa-solid fa-house text-danger"></i></a></li>
+                    <li class="breadcrumb-item"><a >bags</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" href="#">Innovative School Backpack</li>
+                </ol>
+            </nav>
+            @RenderBody()
+        </main>
+    </div>
+
+    
+    <footer class="text-center text-lg-start bg-light text-muted pt-1">
+        <section class="">
+            <div class="container text-center text-md-start mt-5">
+                <div class="row mt-3">
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            <i class="fas fa-shopping-bag me-3"></i>ProductApp
+                        </h6>
+                        <p>
+                            Discover top-quality bags, backpacks, and travel essentials designed for modern lifestyles.
+                            Shop with confidence and enjoy great deals every day!
+                        </p>
+                    </div>
+
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Shop</h6>
+                        <p><a href="#!" class="text-reset">School Bags</a></p>
+                        <p><a href="#!" class="text-reset">Travel Backpacks</a></p>
+                        <p><a href="#!" class="text-reset">Laptop Bags</a></p>
+                    </div>
+
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Customer Service</h6>
+                        <p><a href="#!" class="text-reset">My Account</a></p>
+                        <p><a href="#!" class="text-reset">Track Order</a></p>
+                        <p><a href="#!" class="text-reset">Returns</a></p>
+                        <p><a href="#!" class="text-reset">FAQs</a></p>
+                    </div>
+
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Contact Us</h6>
+                        <p><i class="fas fa-map-marker-alt me-3"></i> 123 Bag Street, Helsinki, Finland</p>
+                        <p><i class="fas fa-envelope me-3"></i> support@productapp.com</p>
+                        <p><i class="fas fa-phone me-3"></i> +358 45 123 4567</p>
+                        <p><i class="fas fa-clock me-3"></i> Mon–Fri: 9AM – 6PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2025 ProductApp. All rights reserved.
+        </div>
+    </footer>
+
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" ></script>
+    <script src="~/js/toastMessagePlugin.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+
